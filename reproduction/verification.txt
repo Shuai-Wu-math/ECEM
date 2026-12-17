@@ -1,0 +1,42 @@
+..................
+----------------------------------------------------------------------
+Ran 18 tests in 1.436s
+
+OK
+test_circle 4.829470157119431e-15 4.4026721346570126e-15
+test_complex 1.281574444413369e-15 1.6933638397494393e-15
+test_curve 0.0 0.0
+test_custom_curve 9.71445146547012e-17 1.3263253941205473e-15
+test_forcing 6.106226635438361e-16 5.738720680478996e-16
+test_forcing 9.992007221626409e-16 6.067920414054415e-16
+test_forcing 1.7208456881689926e-15 1.0076083309477297e-15
+test_piecewise 1.6653345369377348e-15 4.027239895144678e-15
+test_plate 4.440892098500626e-16 1.4654514320209588e-15
+test_user_particular 0.0 0.0
+u(-0.4, 0.2) = 0.14667938586175827
+{'arnoldi': True, 'dof': 57, 'scaled_condition_number': 271392.1153901315, 'boundary_residual': 7.880442197730988e-16}
+Deflection at (0.2, 0.2): 0.00014139330150804322
+{'arnoldi': True, 'dof': 130, 'scaled_condition_number': 122778771057.50989, 'boundary_residual': 1.0137307015049045e-14}
+{'arnoldi': False, 'dof': 69, 'scaled_condition_number': 37213415.17528666, 'boundary_residual': 5.9321106749434205e-15}
+Regular and corner columns: 182 50
+Deflection: 0.0029475510318425213
+Velocity at the center: -0.20519171283206458 1.3877787807814455e-11
+cavity -0.11790231118443456 4.2215225221447807e-13
+step relative change 1.3293781829230541e-08
+step 0.2182672723541228 1.4623443423890174e-08
+contraction relative change 7.420974992828969e-06
+contraction 0.0019219470401674599 6.557500657818248e-08
+lshape         768 points   relative difference 3.355e-13
+crack         1722 points   relative difference 9.926e-12
+notch         1688 points   relative difference 6.736e-09
+snowflake      914 points   relative difference 1.068e-12
+drum           625 points   relative difference 2.956e-10
+step          2048 points   velocity difference 2.344e-08
+Domain          L    Relative L2     Value RMS     Normal RMS
+vnotch_225     36    1.60873e-10   4.36050e-13   1.50544e-12
+vnotch_270     50    4.50176e-09   2.74497e-12   7.25096e-12
+vnotch_315     50    5.78563e-07   1.92349e-09   3.86846e-09
+cross         128    9.46071e-09   2.32614e-12   4.07655e-12
+Tangent wedge RMS 1.6393745335630918e-08
+Curvature-corrected RMS 9.969728271212584e-10
+Sampled relative velocity change 9.36258659069419e-08

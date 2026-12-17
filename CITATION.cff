@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite ECEM and the associated paper when using this software."
+type: software
+title: "ECEM: Enriched Circular Embedding Methods"
+authors:
+  - family-names: Chen
+    given-names: Sheng
+  - family-names: Shen
+    given-names: Jie
+  - family-names: Wu
+    given-names: Shuai
+version: 0.1.0
+license: MIT
+repository-code: https://github.com/Shuai-Wu-math/ECEM
+abstract: "Python solvers accompanying Stably Enriched Circular Embedding Methods for Nonsmooth Complex Domains."
+keywords:
+  - spectral methods
+  - elliptic equations
+  - corner singularities
+  - circular embedding
